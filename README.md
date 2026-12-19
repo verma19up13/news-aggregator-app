@@ -29,4 +29,7 @@ news-aggregator-app/
 ├── style.css           # Stylesheet and layout rules
 └── README.md           # Project documentation
 
+## How to Run Locally
+1. Replace `YOUR_API_KEY_HERE` in `script.js` with your free API key from [newsapi.org](https://newsapi.org/).
+2. Open `index.html` using VS Code **Live Server**.
 
