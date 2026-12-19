@@ -3,7 +3,7 @@
 A responsive news aggregator web application built with vanilla **HTML**, **CSS**, and **JavaScript** (Fetch API) that retrieves real-time headlines using the **NewsAPI**. Browse news by category, search any topic, and open full articles in a new tab.
 
 ## Live Demo
-- **GitHub Pages:** [https://vermavishal28112004.github.io/news-aggregator-app/](https://vermavishal28112004.github.io/news-aggregator-app/)
+- **GitHub Pages:** [https://vermavishal28112004.github.io/news-aggregator-app/]( https://verma19up13.github.io/news-aggregator-app/)
 
 > **Note:** NewsAPI's free developer plan only allows requests from `localhost` / `127.0.0.1`. On the live GitHub Pages URL, the app interface and styling will load, while live news cards require running the project locally with your own API key.
 
