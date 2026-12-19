@@ -1,4 +1,4 @@
-const API_KEY = "of7c9536bc4b47e39e3cLf5aad010f9d"; // Replace with your actual
+const API_KEY = "YOUR_API_KEY_HERE"; // Replace with your actual
 const url = "https://newsapi.org/v2/everything?q=";
 
 window.addEventListener("load", () => fetchNews("India"));
